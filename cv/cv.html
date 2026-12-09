@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>CV · Chayma Ben Ahmed</title>
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --ink: #1B1530; --plum: #3A2560; --coral: #FF6B57; --mint: #BFEFDC; --paper: #FBF8F4; --muted: #6E6680; --line: #E7E0EF; }
+body { width: 210mm; height: 297mm; font: 9.6pt/1.5 'Segoe UI', Arial, sans-serif; color: var(--ink); background: var(--paper); overflow: hidden; }
+.top { position: relative; height: 66mm; background: var(--ink); color: #fff; padding: 13mm 15mm 0 66mm; overflow: hidden; }
+.top::before { content: ""; position: absolute; right: -36mm; top: -44mm; width: 84mm; height: 84mm; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #FF8A78, var(--coral) 45%, #C63E5F); opacity: .9; }
+.top::after { content: "</>"; position: absolute; right: 14mm; bottom: 8mm; font: 700 30pt Consolas, monospace; color: rgba(255,255,255,.08); }
+.photo { position: absolute; left: 15mm; top: 12mm; width: 42mm; height: 42mm; border-radius: 50%; object-fit: cover; border: 2.2mm solid var(--mint); }
+.tag { display: inline-block; font: 700 7.6pt Consolas, monospace; letter-spacing: 1.4pt; text-transform: uppercase; background: var(--mint); color: var(--ink); padding: 1.4mm 2.6mm; border-radius: 99px; }
+h1 { position: relative; font: 800 30pt/1 'Segoe UI', Arial, sans-serif; letter-spacing: -.6pt; margin: 4mm 0 2mm; }
+h1 span { color: var(--mint); }
+.role { position: relative; font: 600 11pt 'Segoe UI', sans-serif; color: #fff; }
+.sub { position: relative; color: #C9C0DA; font-size: 9pt; margin-top: 1mm; }
+.contact { display: flex; gap: 6mm; padding: 3.2mm 15mm; background: var(--plum); color: #fff; font-size: 8.8pt; }
+.contact b { color: var(--mint); font: 700 7.4pt Consolas, monospace; letter-spacing: 1pt; margin-right: 1.6mm; }
+.grid { display: grid; grid-template-columns: 1fr 64mm; gap: 9mm; padding: 8mm 15mm 0; }
+h2 { font: 700 8.4pt Consolas, monospace; letter-spacing: 2pt; text-transform: uppercase; color: var(--plum); display: flex; align-items: center; gap: 2.4mm; margin: 0 0 3mm; }
+h2::before { content: ""; width: 3.2mm; height: 3.2mm; border-radius: 50%; background: var(--coral); }
+h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+section { margin-bottom: 6.2mm; }
+p { margin-bottom: 2mm; }
+.item { display: grid; grid-template-columns: 22mm 1fr; gap: 3mm; margin-bottom: 3mm; }
+.item .y { font: 700 8.2pt Consolas, monospace; color: var(--coral); padding-top: .4mm; }
+.item b { display: block; font-size: 9.8pt; }
+.item span { color: var(--muted); font-size: 8.8pt; }
+ul { list-style: none; }
+.proj li { position: relative; padding-left: 5mm; margin-bottom: 1.8mm; }
+.proj li::before { content: "▸"; position: absolute; left: 0; color: var(--coral); }
+.note { font-style: italic; color: var(--muted); font-size: 8.6pt; }
+.side { background: #fff; border: 1px solid var(--line); border-radius: 4mm; padding: 6mm 5.5mm 2mm; align-self: start; }
+.pills { display: flex; flex-wrap: wrap; gap: 1.6mm; }
+.pills li { font-size: 8.4pt; padding: .9mm 2.4mm; border-radius: 99px; background: #F3EEF8; color: var(--plum); }
+.pills.soft li { background: #FFF0EC; color: #B23E2C; }
+.sublabel { font: 700 7pt Consolas, monospace; letter-spacing: 1pt; color: var(--muted); text-transform: uppercase; margin: 0 0 1.6mm; }
+.langs li { display: flex; justify-content: space-between; margin-bottom: 1.4mm; font-size: 9pt; }
+.langs li em { font-style: normal; color: var(--muted); }
+.certs li { display: grid; grid-template-columns: 4.5mm 1fr; gap: 1.5mm; margin-bottom: 1.7mm; font-size: 8.9pt; line-height: 1.35; }
+.certs li::before { content: "✓"; color: #1F9C74; font-weight: 700; }
+.certs li.wip::before { content: "◔"; color: var(--coral); }
+.certs .grp { font: 700 7pt Consolas, monospace; letter-spacing: 1pt; color: var(--muted); text-transform: uppercase; margin: 2.6mm 0 1.6mm; display: block; }
+.foot { position: absolute; bottom: 0; left: 0; right: 0; height: 9mm; background: var(--ink); color: #C9C0DA; font: 7.6pt Consolas, monospace; letter-spacing: 1pt; display: flex; align-items: center; justify-content: space-between; padding: 0 15mm; }
+.foot i { font-style: normal; color: var(--mint); }
+</style>
+</head>
+<body>
+<header class="top">
+  <img class="photo" src="photo.jpg" alt="Chayma Ben Ahmed">
+  <span class="tag">À la recherche d'un stage</span>
+  <h1>Chayma <span>Ben Ahmed</span></h1>
+  <div class="role">Développeuse e-commerce</div>
+  <div class="sub">Étudiante en 2e année de Licence E-Business · ESSEC Tunis</div>
+</header>
+<div class="contact">
+  <span><b>E-MAIL</b>chaymabenahmed003@gmail.com</span>
+  <span><b>TÉL.</b>+216 28 600 711</span>
+</div>
+
+<div class="grid">
+  <main>
+    <section>
+      <h2>Profil</h2>
+      <p>Étudiante sérieuse, motivée et organisée, passionnée par le développement web et le digital. Je souhaite mettre mes compétences en HTML, CSS et JavaScript au service d'une équipe e-commerce, pour concevoir des boutiques en ligne rapides, claires et agréables à utiliser.</p>
+    </section>
+    <section>
+      <h2>Formation</h2>
+      <div class="item"><span class="y">2026 – 2027</span><div><b>Licence E-Business, 2e année</b><span>ESSEC Tunis</span></div></div>
+      <div class="item"><span class="y">2025 – 2026</span><div><b>Licence en Sciences de l'Informatique et de Gestion, 1re année</b><span>ESSEC Tunis</span></div></div>
+      <div class="item"><span class="y">2025</span><div><b>Baccalauréat</b><span>Mention Assez Bien</span></div></div>
+    </section>
+    <section>
+      <h2>Projets académiques</h2>
+      <ul class="proj">
+        <li><b>TahlilTable</b> : conception d'une application IA (RAG + agent) qui explique un bilan sanguin et propose un menu tunisien adapté, avec site et démo en ligne.</li>
+        <li>Réalisation de pages web en HTML et CSS dans le cadre de projets universitaires.</li>
+        <li>Étude et présentation du code d'un chatbot (serveur Node.js/Express et interface JavaScript).</li>
+        <li>Conception d'un poster sur 6 métiers du commerce digital, dont celui de développeur e-commerce.</li>
+        <li>Création et montage de vidéos pour des projets académiques et personnels.</li>
+      </ul>
+      <p class="note">Pas encore d'expérience professionnelle : très motivée pour progresser grâce à un stage et à des projets concrets.</p>
+    </section>
+    <section>
+      <h2>Centres d'intérêt</h2>
+      <ul class="pills soft">
+        <li>Technologies digitales</li><li>Création de contenu</li><li>Design et montage vidéo</li><li>Veille technologique</li><li>Lecture et sport</li>
+      </ul>
+    </section>
+  </main>
+
+  <aside class="side">
+    <section>
+      <h2>Compétences</h2>
+      <div class="sublabel">Techniques</div>
+      <ul class="pills" style="margin-bottom:3mm">
+        <li>HTML, CSS</li><li>Intégration de pages web</li><li>JavaScript</li><li>Node.js (notions)</li><li>SQL, bases de données</li><li>Montage vidéo</li><li>Canva</li><li>Word, PowerPoint</li>
+      </ul>
+      <div class="sublabel">Comportementales</div>
+      <ul class="pills soft">
+        <li>Organisation</li><li>Autonomie</li><li>Esprit d'équipe</li><li>Créativité</li><li>Apprentissage rapide</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Langues</h2>
+      <ul class="langs">
+        <li>Français <em>courant</em></li>
+        <li>Italien <em>bon niveau</em></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Certifications</h2>
+      <ul class="certs">
+        <li class="wip">MTA Database Fundamentals (préparation en cours)</li>
+        <span class="grp">Médias &amp; journalisme</span>
+        <li>Éducation aux médias &amp; droit d'accès à l'information</li>
+        <li>Formats journalistiques</li>
+        <li>Animation studio</li>
+        <li>Animation &amp; émission radio</li>
+        <span class="grp">Citoyenneté</span>
+        <li>Code budgétaire municipal</li>
+        <li>Éducation civique &amp; citoyenneté</li>
+      </ul>
+    </section>
+  </aside>
+</div>
+<div class="foot"><span>CHAYMA BEN AHMED · CV 2026</span><i>HTML · CSS · JS · E-COMMERCE</i></div>
+</body>
+</html>

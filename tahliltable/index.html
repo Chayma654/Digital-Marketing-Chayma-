@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TahlilTable · Tes analyses, ton assiette</title>
+<meta name="description" content="TahlilTable explique un bilan sanguin en mots simples (français / darija) et propose un menu tunisien, une liste de courses en DT et un rappel de contrôle. Projet de Marketing Digital, ESSECT 2026.">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a href="#" class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Tahlil<b>Table</b></a>
+  <nav aria-label="Sections"><a href="#probleme">Problème</a><a href="#demo">Démo</a><a href="#etapes">7 étapes</a><a href="#ia">Approche IA</a><a href="#ethique">Éthique</a><a href="#marketing">Marketing</a></nav>
+  <a class="btn btn-red sm" href="#demo">Essayer</a>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">Projet Marketing Digital &amp; IA · ESSECT 2026</p>
+    <h1>Tes analyses, <em>enfin lisibles.</em><br>Ton assiette, <em>enfin adaptée.</em></h1>
+    <p class="lead">TahlilTable explique un bilan sanguin en mots simples, en <b>français</b> ou en <b>darija</b>, puis passe à l'action : un <b>menu tunisien</b> de la semaine, une <b>liste de courses en dinars</b> et un <b>rappel de contrôle</b>.</p>
+    <div class="name-split">
+      <div><span class="ar">تحليل</span><b>tahlil</b><small>analyse</small></div>
+      <span class="plus">+</span>
+      <div><span class="ar">🍽</span><b>table</b><small>repas</small></div>
+    </div>
+    <div class="cta"><a class="btn btn-red" href="#demo">Lancer la démo</a><a class="btn btn-line" href="#etapes">Les 7 étapes</a></div>
+    <p class="disclaimer">⚕ Aucun diagnostic. Chaque résultat est à valider avec un professionnel de santé.</p>
+  </div>
+  <div class="hero-visual" aria-hidden="true">
+    <div class="sheet" id="heroSheet">
+      <div class="sheet-head"><b>BILAN SANGUIN</b><span>données fictives</span></div>
+      <div class="row" style="--d:0"><span>Glycémie à jeun</span><span class="v">0,92 g/L</span><i class="ok"></i></div>
+      <div class="row" style="--d:1"><span>Cholestérol total</span><span class="v">1,85 g/L</span><i class="ok"></i></div>
+      <div class="row hl" style="--d:2"><span>Ferritine</span><span class="v">9 ng/mL</span><i class="low"></i></div>
+      <div class="row" style="--d:3"><span>Vitamine D</span><span class="v">34 ng/mL</span><i class="ok"></i></div>
+      <div class="row" style="--d:4"><span>Hémoglobine</span><span class="v">12,4 g/dL</span><i class="ok"></i></div>
+      <div class="stamp">ANALYSÉ</div>
+    </div>
+    <div class="arrow-flow"><span></span></div>
+    <div class="plate">
+      <svg viewBox="0 0 220 220"><circle cx="110" cy="110" r="104" fill="#fff" stroke="#E9DCC8" stroke-width="3"/><circle cx="110" cy="110" r="78" fill="#FBF3E6" stroke="#EADBC4" stroke-width="2"/>
+        <g class="food"><circle cx="88" cy="96" r="30" fill="#B5652E"/><circle cx="80" cy="90" r="4" fill="#E2B27A"/><circle cx="94" cy="100" r="4" fill="#E2B27A"/><circle cx="86" cy="106" r="3.5" fill="#E2B27A"/><circle cx="98" cy="86" r="3.5" fill="#E2B27A"/>
+        <path d="M118 120c10-24 40-22 46-2-10 16-36 20-46 2z" fill="#4E8B3E"/><path d="M124 116c8-10 24-12 34-2" stroke="#2F6127" stroke-width="2" fill="none"/>
+        <circle cx="132" cy="80" r="13" fill="#F2D14A"/><circle cx="132" cy="80" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M132 71v18M123 80h18" stroke="#fff" stroke-width="1.5"/>
+        <path d="M74 136c14 10 34 12 48 4" stroke="#C8402E" stroke-width="6" stroke-linecap="round" fill="none"/></g>
+      </svg>
+      <span class="tag t1">lentilles</span><span class="tag t2">persil</span><span class="tag t3">citron</span>
+    </div>
+  </div>
+</section>
+
+<section id="probleme" class="band">
+  <div class="wrap">
+    <p class="eyebrow">01 · Le problème</p>
+    <h2>On reçoit ses analyses… <em>et on ne sait pas quoi en faire.</em></h2>
+    <div class="probs">
+      <article class="prob"><span class="ico">🧾</span><h3>Des chiffres illisibles</h3><p>« Ferritine 9 ng/mL » : est-ce bas ? grave ? Les valeurs de référence sont là, mais personne ne les explique.</p></article>
+      <article class="prob"><span class="ico">📋</span><h3>Des conseils génériques</h3><p>« Mangez plus de fer. » Oui, mais quoi, concrètement, dans une cuisine tunisienne et avec quel budget ?</p></article>
+      <article class="prob"><span class="ico">⏳</span><h3>Aucun suivi</h3><p>Le contrôle dans trois mois est vite oublié. Les habitudes reviennent, le problème aussi.</p></article>
+    </div>
+    <div class="target">
+      <div><span class="eyebrow">Cible</span><p><b>Jeunes adultes et familles</b> qui font un bilan sanguin et veulent comprendre leurs résultats sans jargon.</p></div>
+      <div><span class="eyebrow">Solution</span><p>Une application qui <b>explique</b> les résultats (sans diagnostic) et construit un <b>plan alimentaire concret</b> avec des plats tunisiens, à valider par un professionnel de santé.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEMO -->
+<section id="demo" class="demo">
+  <div class="wrap">
+    <p class="eyebrow">02 · La démo</p>
+    <h2>Essayez TahlilTable <em>avec des données fictives.</em></h2>
+    <p class="sub">Tout se passe dans votre navigateur : rien n'est envoyé ni enregistré. Les valeurs et les prix sont indicatifs.</p>
+    <div class="demo-actions"><button class="btn btn-red" id="autoplay" type="button">▶ Scénario : l'étudiante à la ferritine basse</button><button class="btn btn-line" id="reset" type="button">Recommencer</button></div>
+
+    <div class="app" id="app">
+      <aside class="app-side">
+        <div class="app-logo">Tahlil<b>Table</b></div>
+        <ol class="steps" id="steps">
+          <li data-s="0">Profil</li><li data-s="1">Analyses</li><li data-s="2">Explication</li><li data-s="3">Menu</li><li data-s="4">Courses</li><li data-s="5">Rappel</li>
+        </ol>
+        <div class="lang-toggle" role="group" aria-label="Langue des explications">
+          <button type="button" data-l="fr" class="on">Français</button><button type="button" data-l="tn">Darija</button>
+        </div>
+        <div class="trace">
+          <p class="trace-title">Journal de l'agent</p>
+          <ol id="trace"><li class="idle">En attente du profil…</li></ol>
+        </div>
+      </aside>
+
+      <div class="app-main">
+        <!-- 0 profil -->
+        <section class="pane" data-p="0">
+          <h3>Ton profil</h3>
+          <p class="hint">Utile pour choisir les bonnes valeurs de référence et adapter le menu.</p>
+          <div class="form-grid">
+            <label>Âge<input id="age" type="number" min="16" max="90" value="21"></label>
+            <label>Sexe<select id="sex"><option value="F">Femme</option><option value="H">Homme</option></select></label>
+            <label>Budget courses / semaine<span class="unit"><input id="budget" type="number" min="20" max="400" value="60"><em>DT</em></span></label>
+            <label>Personnes au foyer<input id="people" type="number" min="1" max="8" value="1"></label>
+          </div>
+          <p class="lbl">Habitudes et préférences</p>
+          <div class="chips" id="habits">
+            <button type="button" data-h="noliver">Pas de foie</button>
+            <button type="button" data-h="nofish">Pas de poisson</button>
+            <button type="button" data-h="veg">Végétarien</button>
+            <button type="button" data-h="tea">Thé après le repas</button>
+            <button type="button" data-h="fried">Beaucoup de friture</button>
+            <button type="button" data-h="sweet">Beaucoup de sucreries</button>
+          </div>
+          <div class="pane-actions"><button class="btn btn-red" id="toLab" type="button">Continuer →</button></div>
+        </section>
+
+        <!-- 1 analyses -->
+        <section class="pane" data-p="1" hidden>
+          <h3>Tes résultats</h3>
+          <p class="hint">Recopie les valeurs de ton compte rendu. Laisse vide ce que tu n'as pas. <button class="link" id="fillDemo" type="button">Remplir avec un exemple fictif</button></p>
+          <div class="labs" id="labs"></div>
+          <label class="confirm"><input type="checkbox" id="confirm"> Je confirme que ces valeurs correspondent à mon compte rendu (une erreur de saisie fausserait l'explication).</label>
+          <div class="pane-actions"><button class="btn btn-line" data-back="0" type="button">← Retour</button><button class="btn btn-red" id="analyse" type="button" disabled>Analyser mes résultats</button></div>
+        </section>
+
+        <!-- 2 explication -->
+        <section class="pane" data-p="2" hidden>
+          <h3>Ce que disent tes résultats</h3>
+          <div class="alert" id="urgent" hidden></div>
+          <div id="explain" class="explain"></div>
+          <div class="doctor">⚕ <span id="doctorTxt">Ceci n'est pas un diagnostic. Parle de ces résultats à ton médecin.</span></div>
+          <div class="pane-actions"><button class="btn btn-line" data-back="1" type="button">← Modifier</button><button class="btn btn-red" id="toMenu" type="button">Générer mon menu →</button></div>
+        </section>
+
+        <!-- 3 menu -->
+        <section class="pane" data-p="3" hidden>
+          <h3>Ton menu tunisien de la semaine</h3>
+          <div class="goals" id="goals"></div>
+          <div class="week" id="week"></div>
+          <div class="intake" id="intake"></div>
+          <div class="pane-actions"><button class="btn btn-line" id="reroll" type="button">↻ Autres plats</button><button class="btn btn-red" id="toShop" type="button">Liste de courses →</button></div>
+        </section>
+
+        <!-- 4 courses -->
+        <section class="pane" data-p="4" hidden>
+          <h3>Ta liste de courses</h3>
+          <div class="budgetbar" id="budgetbar"></div>
+          <ul class="shop" id="shop"></ul>
+          <p class="fine">Prix estimatifs en DT, à vérifier au marché ou en magasin. Ils servent à comparer avec ton budget, pas de prix officiels.</p>
+          <div class="pane-actions"><button class="btn btn-line" id="cheaper" type="button">Version plus économique</button><button class="btn btn-red" id="toRemind" type="button">Programmer le suivi →</button></div>
+        </section>
+
+        <!-- 5 rappel -->
+        <section class="pane" data-p="5" hidden>
+          <h3>Ton suivi</h3>
+          <div class="remind">
+            <div class="cal" id="cal"></div>
+            <div>
+              <p id="remindTxt"></p>
+              <div class="pane-actions left"><button class="btn btn-red" id="ics" type="button">Ajouter à mon agenda (.ics)</button><button class="btn btn-line" id="print" type="button">Imprimer mon plan</button></div>
+            </div>
+          </div>
+          <div class="final" id="final"></div>
+        </section>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 STEPS -->
+<section id="etapes" class="steps7">
+  <div class="wrap">
+    <p class="eyebrow">03 · Le projet en 7 étapes</p>
+    <h2>De l'idéation <em>à la conception.</em></h2>
+    <div class="acc" id="acc">
+      <details open><summary><span>01</span>Du problème à l'idée</summary><div><p><b>Problème :</b> beaucoup de personnes reçoivent leurs analyses sans les comprendre et repartent avec des conseils alimentaires génériques, peu adaptés à la cuisine tunisienne et à leur budget.</p><p><b>Cible :</b> jeunes adultes et familles qui font un bilan sanguin. <b>Solution :</b> une application qui explique les résultats en mots simples (français / darija) et construit un plan alimentaire concret avec des plats tunisiens, à valider par un professionnel de santé. <b>Nom :</b> TahlilTable (tahlil = analyse, table = repas).</p></div></details>
+      <details><summary><span>02</span>Fonctionnalités et originalité</summary><div><ol><li><b>Expliquer</b> les résultats (glycémie, cholestérol, fer/ferritine, vitamine D, hémoglobine) par rapport aux valeurs de référence, sans diagnostic.</li><li><b>Planifier</b> un menu de la semaine avec des plats tunisiens adaptés, et calculer les apports.</li><li><b>Organiser</b> une liste de courses avec budget en DT et programmer un rappel de contrôle.</li></ol><p><b>Originalité :</b> contrairement à un chatbot généraliste, TahlilTable relie les analyses médicales à la cuisine tunisienne et au budget local, et <b>passe à l'action</b> (menu, courses, rappel) au lieu de se limiter à une explication.</p></div></details>
+      <details><summary><span>03</span>Approche IA : RAG + agent</summary><div><p><b>RAG</b> pour les connaissances spécifiques : valeurs de référence, recommandations nutritionnelles, composition des aliments tunisiens. <b>Agent</b> pour choisir les actions et les outils selon le cas : calculateur d'apports, générateur de menu, liste de courses avec budget, rappel de contrôle.</p><p><b>Justification :</b> le besoin combine connaissances spécifiques et actions. <b>Un seul agent suffit</b> : plusieurs agents n'apporteraient pas de gain suffisant pour ce périmètre.</p></div></details>
+      <details><summary><span>04</span>Données, connaissances et outils</summary><div><table><thead><tr><th>Donnée</th><th>Source</th><th>Utilité</th></tr></thead><tbody><tr><td>Résultats d'analyses, âge, sexe</td><td>Saisie par l'utilisateur</td><td>Personnaliser</td></tr><tr><td>Valeurs de référence, recommandations nutritionnelles</td><td>Documents médicaux (RAG)</td><td>Interpréter correctement</td></tr><tr><td>Aliments et plats tunisiens, prix</td><td>Base nutritionnelle locale (RAG)</td><td>Adapter menus et budget</td></tr></tbody></table><p><b>Modèle :</b> un modèle de langage (GPT ou Gemini) pour analyser et rédiger. <b>Outils :</b> calculateur d'apports, générateur de menu, liste de courses, rappel de suivi, recherche documentaire.</p></div></details>
+      <details><summary><span>05</span>Schéma de fonctionnement</summary><div><p>Voir le schéma détaillé dans la section <a href="#ia">Approche IA</a> : saisie → confirmation → agent → RAG → outils → explication, menu, courses, rappel → validation par un professionnel.</p></div></details>
+      <details><summary><span>06</span>Scénario concret</summary><div><ol><li>Une étudiante veut comprendre son bilan (données fictives).</li><li>Elle saisit une ferritine basse, son budget et ses habitudes.</li><li>L'agent consulte le RAG : la valeur est sous la référence du laboratoire.</li><li>Il génère un menu tunisien riche en fer (lentilles, épinards, persil, citron), calcule les apports et établit la liste de courses en DT.</li><li>Il programme un rappel de contrôle dans 3 mois et ajoute : « Parle de ces résultats à ton médecin. »</li></ol><p>C'est exactement le scénario du bouton <b>▶</b> de la démo.</p></div></details>
+      <details><summary><span>07</span>Contraintes et responsabilité</summary><div><p><b>Contrainte technique ou économique :</b> les appels répétés aux modèles coûtent cher et la lecture des valeurs peut contenir des erreurs. <b>Mesures :</b> réponses mises en mémoire pour les cas fréquents, calculs faits par des outils plutôt que par le modèle, confirmation des valeurs par l'utilisateur avant l'analyse.</p><p><b>Enjeu éthique :</b> une erreur de santé peut nuire, et les données médicales sont très sensibles. <b>Mesures :</b> aucun diagnostic, validation par un professionnel de santé, consentement explicite, conservation minimale des données.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- AI -->
+<section id="ia" class="ia">
+  <div class="wrap">
+    <p class="eyebrow">04 · Approche IA</p>
+    <h2>Un agent, une base de connaissances, <em>des outils.</em></h2>
+    <div class="flow" aria-label="Schéma de fonctionnement">
+      <svg viewBox="0 0 1000 420" role="img" aria-labelledby="flowT"><title id="flowT">Utilisateur, agent, RAG et outils</title>
+        <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F3B3A"/></marker></defs>
+        <g class="fl" stroke="#0F3B3A" stroke-width="2" fill="none" marker-end="url(#ar)">
+          <path d="M170 210H300"/><path d="M590 160C640 110 660 90 700 82"/><path d="M590 260C640 310 660 330 700 338"/><path d="M590 210H700"/><path d="M445 120V70"/><path d="M445 300V350" />
+        </g>
+        <g font-family="IBM Plex Sans, sans-serif" font-size="15" fill="#0F3B3A">
+          <rect x="20" y="160" width="150" height="100" rx="14" fill="#fff" stroke="#0F3B3A" stroke-width="2"/><text x="95" y="200" text-anchor="middle" font-weight="600">Utilisateur</text><text x="95" y="222" text-anchor="middle" font-size="12">valeurs + profil</text><text x="95" y="240" text-anchor="middle" font-size="12">✓ confirmation</text>
+          <rect x="300" y="120" width="290" height="180" rx="22" fill="#0F3B3A"/><text x="445" y="185" text-anchor="middle" fill="#fff" font-size="22" font-family="Fraunces, serif" font-weight="600">Agent TahlilTable</text><text x="445" y="212" text-anchor="middle" fill="#BFE3D6" font-size="13">choisit les actions selon le cas</text><text x="445" y="236" text-anchor="middle" fill="#BFE3D6" font-size="13">LLM (GPT ou Gemini)</text><text x="445" y="270" text-anchor="middle" fill="#F2C26B" font-size="12">aucun diagnostic · calculs par outils</text>
+          <rect x="330" y="14" width="230" height="56" rx="12" fill="#FDF1E3" stroke="#C8402E" stroke-width="2"/><text x="445" y="38" text-anchor="middle" font-weight="600" fill="#C8402E">Base RAG</text><text x="445" y="57" text-anchor="middle" font-size="12">références · nutrition · plats tunisiens</text>
+          <rect x="330" y="350" width="230" height="56" rx="12" fill="#fff" stroke="#0F3B3A" stroke-width="2" stroke-dasharray="5 4"/><text x="445" y="374" text-anchor="middle" font-weight="600">Mémoire des cas fréquents</text><text x="445" y="393" text-anchor="middle" font-size="12">réduit le coût des appels</text>
+          <g><rect x="700" y="50" width="270" height="60" rx="12" fill="#fff" stroke="#E9A93A" stroke-width="2"/><text x="720" y="77" font-weight="600">🧮 Calculateur d'apports</text><text x="720" y="96" font-size="12">fer, fibres, calories par plat</text></g>
+          <g><rect x="700" y="125" width="270" height="60" rx="12" fill="#fff" stroke="#E9A93A" stroke-width="2"/><text x="720" y="152" font-weight="600">🍲 Générateur de menu</text><text x="720" y="171" font-size="12">plats tunisiens, préférences</text></g>
+          <g><rect x="700" y="200" width="270" height="60" rx="12" fill="#fff" stroke="#E9A93A" stroke-width="2"/><text x="720" y="227" font-weight="600">🛒 Courses + budget DT</text><text x="720" y="246" font-size="12">quantités, prix estimatifs</text></g>
+          <g><rect x="700" y="275" width="270" height="60" rx="12" fill="#fff" stroke="#E9A93A" stroke-width="2"/><text x="720" y="302" font-weight="600">⏰ Rappel de contrôle</text><text x="720" y="321" font-size="12">dans 3 mois, fichier agenda</text></g>
+          <text x="835" y="370" text-anchor="middle" font-size="13" fill="#C8402E" font-weight="600">→ validation par un professionnel de santé</text>
+        </g>
+      </svg>
+    </div>
+    <div class="why">
+      <article><h3>Pourquoi le RAG ?</h3><p>Les valeurs de référence, les recommandations et la composition des plats tunisiens sont des connaissances précises : elles doivent venir de documents vérifiés, pas de la mémoire du modèle.</p></article>
+      <article><h3>Pourquoi un agent ?</h3><p>L'utilisateur ne veut pas seulement une explication : il faut agir (menu, calcul, courses, rappel). L'agent choisit les outils selon le cas.</p></article>
+      <article><h3>Pourquoi un seul ?</h3><p>Le périmètre est clair et les étapes s'enchaînent. Plusieurs agents ajouteraient du coût et de la complexité sans gain suffisant.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ETHICS -->
+<section id="ethique" class="ethics">
+  <div class="wrap">
+    <p class="eyebrow">05 · Contraintes et responsabilité</p>
+    <h2>La santé d'abord, <em>la technologie ensuite.</em></h2>
+    <div class="rules">
+      <div class="rule"><b>Aucun diagnostic</b><p>TahlilTable situe une valeur par rapport à une référence. Il ne nomme jamais de maladie et ne prescrit rien.</p></div>
+      <div class="rule"><b>Validation humaine</b><p>Chaque explication se termine par « Parle de ces résultats à ton médecin ». Les valeurs très éloignées déclenchent une alerte, pas un menu.</p></div>
+      <div class="rule"><b>Confirmation des valeurs</b><p>L'utilisateur confirme sa saisie avant l'analyse, pour éviter qu'une faute de frappe fausse tout.</p></div>
+      <div class="rule"><b>Calculs par des outils</b><p>Les apports et le budget sont calculés par du code, pas « devinés » par le modèle.</p></div>
+      <div class="rule"><b>Consentement explicite</b><p>Données de santé = données sensibles. Accord clair avant toute conservation, suppression possible à tout moment.</p></div>
+      <div class="rule"><b>Conservation minimale</b><p>Seul le nécessaire est gardé. Aucune revente, aucune publicité ciblée sur la santé.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MARKETING -->
+<section id="marketing" class="mkt">
+  <div class="wrap">
+    <p class="eyebrow">06 · Stratégie marketing digital</p>
+    <h2>Faire connaître TahlilTable, <em>avec prudence.</em></h2>
+    <div class="mkt-grid">
+      <article><h3>Positionnement</h3><p>« Comprendre ses analyses et passer à table. » Le compagnon santé-cuisine pensé pour la Tunisie, en français et en darija.</p></article>
+      <article><h3>Canaux</h3><ul><li><b>Instagram / TikTok :</b> recettes riches en fer en 30 secondes, « je lis mon bilan avec toi ».</li><li><b>Facebook :</b> groupes familles et étudiants.</li><li><b>SEO :</b> « ferritine basse que manger », « bilan sanguin explication », « recette lentilles tunisienne ».</li><li><b>Partenariats :</b> laboratoires d'analyses et nutritionnistes (QR code sur le compte rendu).</li></ul></article>
+      <article><h3>Tunnel</h3><ol class="funnel"><li style="--w:100%">Découverte : vidéos recettes</li><li style="--w:86%">Intérêt : article « lire son bilan »</li><li style="--w:72%">Essai : première explication gratuite</li><li style="--w:58%">Activation : premier menu + courses</li><li style="--w:44%">Fidélisation : rappel à 3 mois</li><li style="--w:32%">Recommandation : partage en famille</li></ol></article>
+      <article><h3>Indicateurs (KPI)</h3><ul><li>Bilans analysés par semaine</li><li>Taux de menus générés après explication</li><li>Listes de courses utilisées</li><li>Rappels de contrôle confirmés</li><li>Rétention à 3 mois, avis utilisateurs</li></ul></article>
+      <article><h3>Modèle économique</h3><ul><li><b>Gratuit :</b> explication des résultats.</li><li><b>Premium :</b> menus familiaux, suivi multi-bilans.</li><li><b>B2B :</b> offre pour laboratoires et nutritionnistes.</li><li><b>Jamais :</b> vente de données de santé.</li></ul></article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <p>Projet réalisé par <b>Chayma Ben Ahmed</b> · Marketing Digital · ESSECT 2026</p>
+  <p class="fine">Prototype pédagogique. Les valeurs de référence, apports et prix affichés dans la démo sont indicatifs et ne remplacent pas l'avis d'un professionnel de santé.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

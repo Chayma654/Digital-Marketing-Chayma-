@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chayma Ben Ahmed · Développeuse e-commerce</title>
+<meta name="description" content="Portfolio de Chayma Ben Ahmed, étudiante en Licence E-Business à l'ESSEC Tunis : intégration web, e-commerce, création de contenu.">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fragment+Mono&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="boot" aria-hidden="true"><code><span id="bootText"></span><i>_</i></code></div>
+<div class="progress" id="progress"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="logo" href="#top" aria-label="Accueil">&lt;cba/&gt;</a>
+  <nav aria-label="Navigation principale">
+    <a href="#apropos">À propos</a><a href="#projets">Projets</a><a href="#atelier">Atelier</a><a href="#parcours">Parcours</a><a href="#certifs">Certifications</a>
+  </nav>
+  <a class="btn btn-mint sm" href="#contact">Me contacter</a>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="mono kicker"><span class="dot"></span> Étudiante E-Business · ESSEC Tunis · en recherche de stage</p>
+        <h1 class="split" data-split>Chayma<br><em>Ben Ahmed</em></h1>
+        <p class="lead">Je conçois des <span class="rotator" id="rotator">boutiques en ligne</span><br>rapides, claires et agréables à utiliser.</p>
+        <div class="hero-cta">
+          <a class="btn btn-coral magnetic" href="#projets">Voir mes projets</a>
+          <a class="btn btn-line magnetic" href="assets/CV_Chayma_Ben_Ahmed.pdf" download>Télécharger mon CV ↓</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit" aria-hidden="true">
+          <span style="--a:0deg">HTML</span><span style="--a:60deg">CSS</span><span style="--a:120deg">JavaScript</span><span style="--a:180deg">SQL</span><span style="--a:240deg">Canva</span><span style="--a:300deg">Node.js</span>
+        </div>
+        <div class="blob"><img src="assets/chayma.webp" srcset="assets/chayma-sm.webp 420w, assets/chayma.webp 900w" sizes="(max-width:800px) 70vw, 420px" alt="Portrait de Chayma Ben Ahmed" width="900" height="900"></div>
+        <div class="window float" aria-hidden="true">
+          <div class="wbar"><i></i><i></i><i></i><span>panier.js</span></div>
+          <pre><code id="heroCode"></code></pre>
+        </div>
+      </div>
+    </div>
+    <a class="scroll-hint mono" href="#apropos">défiler ↓</a>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="track">
+    <span>HTML</span><b>✦</b><span>CSS</span><b>✦</b><span>JavaScript</span><b>✦</b><span>Intégration web</span><b>✦</b><span>E-commerce</span><b>✦</b><span>SQL</span><b>✦</b><span>Montage vidéo</span><b>✦</b><span>Canva</span><b>✦</b><span>Création de contenu</span><b>✦</b>
+    <span>HTML</span><b>✦</b><span>CSS</span><b>✦</b><span>JavaScript</span><b>✦</b><span>Intégration web</span><b>✦</b><span>E-commerce</span><b>✦</b><span>SQL</span><b>✦</b><span>Montage vidéo</span><b>✦</b><span>Canva</span><b>✦</b><span>Création de contenu</span><b>✦</b>
+  </div></div>
+
+  <!-- ABOUT -->
+  <section id="apropos" class="section about">
+    <div class="wrap two">
+      <div class="reveal">
+        <p class="mono label">01 · À propos</p>
+        <h2>Le code d'un côté,<br><em>le contenu</em> de l'autre.</h2>
+      </div>
+      <div class="reveal">
+        <p class="big">Étudiante sérieuse, motivée et organisée, je suis passionnée par le développement web et le digital. Mon objectif : mettre mes compétences en <b>HTML</b>, <b>CSS</b> et <b>JavaScript</b> au service d'une équipe e-commerce.</p>
+        <p>Je viens aussi du monde des médias : formations en journalisme, animation studio et émission radio. J'aime raconter une marque autant que construire sa vitrine en ligne.</p>
+        <div class="stats">
+          <div><strong data-count="2">0</strong><span>e année de Licence E-Business</span></div>
+          <div><strong data-count="7">0</strong><span>certifications, dont 1 en préparation</span></div>
+          <div><strong data-count="2">0</strong><span>langues étrangères : français, italien</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap skills reveal">
+      <div class="skill-col">
+        <p class="mono label">Techniques</p>
+        <ul class="chips"><li>HTML, CSS</li><li>Intégration de pages web</li><li>JavaScript</li><li>Node.js (notions)</li><li>SQL, bases de données</li><li>Montage vidéo</li><li>Canva</li><li>Word, PowerPoint</li></ul>
+      </div>
+      <div class="skill-col">
+        <p class="mono label">Comportementales</p>
+        <ul class="chips coral"><li>Organisation</li><li>Autonomie</li><li>Esprit d'équipe</li><li>Créativité</li><li>Apprentissage rapide</li></ul>
+      </div>
+      <div class="skill-col">
+        <p class="mono label">Centres d'intérêt</p>
+        <ul class="chips mint"><li>Technologies digitales</li><li>Création de contenu</li><li>Design et montage vidéo</li><li>Veille technologique</li><li>Lecture et sport</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projets" class="section dark">
+    <div class="wrap">
+      <p class="mono label reveal">02 · Projets</p>
+      <h2 class="reveal">Projets <em>académiques.</em></h2>
+
+      <article class="feature reveal">
+        <div class="feature-text">
+          <span class="badge">Projet phare · Marketing Digital & IA</span>
+          <h3>TahlilTable</h3>
+          <p class="mono sub">tahlil = analyse · table = repas</p>
+          <p>Une application IA qui <b>explique un bilan sanguin en mots simples</b> (français / darija), puis construit un <b>menu tunisien adapté</b>, une liste de courses en dinars et un rappel de contrôle. Toujours à valider par un professionnel de santé.</p>
+          <ul class="ticks"><li>Approche IA : RAG + agent avec outils</li><li>Site de présentation + démo interactive</li><li>Les 7 étapes du projet, de l'idée aux enjeux éthiques</li></ul>
+          <a class="btn btn-mint magnetic" href="https://tahliltable.vercel.app" target="_blank" rel="noopener">Ouvrir la démo ↗</a>
+        </div>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="ph-head"><b>TahlilTable</b><span>Mon bilan</span></div>
+            <div class="ph-row"><span>Ferritine</span><i class="bar low"><em></em></i><small>basse</small></div>
+            <div class="ph-row"><span>Hémoglobine</span><i class="bar ok"><em></em></i><small>normale</small></div>
+            <div class="ph-row"><span>Vitamine D</span><i class="bar ok"><em></em></i><small>normale</small></div>
+            <div class="ph-bubble">Ta ferritine est sous la référence du labo. Voici un menu riche en fer 🍋</div>
+            <div class="ph-dish"><span>🥣</span><div><b>Lablabi</b><small>pois chiches · cumin · citron</small></div></div>
+            <div class="ph-dish"><span>🥗</span><div><b>Salade de lentilles</b><small>persil · tomate · citron</small></div></div>
+            <div class="ph-dish"><span>⏰</span><div><b>Rappel</b><small>contrôle dans 3 mois</small></div></div>
+          </div>
+        </div>
+      </article>
+
+      <div class="cards">
+        <article class="card reveal tilt">
+          <div class="cover cover-web" aria-hidden="true">
+            <div class="mini-browser"><div class="mb-bar"><i></i><i></i><i></i></div><div class="mb-body"><b></b><span></span><span></span><div class="mb-grid"><i></i><i></i><i></i></div></div></div>
+          </div>
+          <p class="mono tag">HTML · CSS</p>
+          <h3>Pages web universitaires</h3>
+          <p>Réalisation de pages web en HTML et CSS dans le cadre de projets universitaires : structure, mise en page et intégration.</p>
+        </article>
+        <article class="card reveal tilt">
+          <div class="cover cover-chat" aria-hidden="true">
+            <div class="bub a">Bonjour ! Comment puis-je t'aider ?</div>
+            <div class="bub b">Quels sont vos horaires ?</div>
+            <div class="bub a typing"><i></i><i></i><i></i></div>
+          </div>
+          <p class="mono tag">Node.js · Express · JavaScript</p>
+          <h3>Étude du code d'un chatbot</h3>
+          <p>Étude et présentation du code d'un chatbot : serveur Node.js/Express d'un côté, interface JavaScript de l'autre.</p>
+        </article>
+        <article class="card reveal tilt">
+          <div class="cover cover-poster" aria-hidden="true">
+            <div class="poster"><b>6 métiers</b><span>du commerce digital</span><ol><li class="hl">Développeur e-commerce</li><li></li><li></li><li></li><li></li><li></li></ol></div>
+          </div>
+          <p class="mono tag">Design · Canva</p>
+          <h3>Poster : 6 métiers du digital</h3>
+          <p>Conception d'un poster présentant six métiers du commerce digital, dont celui de développeur e-commerce.</p>
+        </article>
+        <article class="card reveal tilt">
+          <div class="cover cover-video" aria-hidden="true">
+            <div class="timeline-v"><i style="--w:30%"></i><i style="--w:18%"></i><i style="--w:26%"></i><i style="--w:14%"></i></div>
+            <div class="timeline-v b"><i style="--w:44%"></i><i style="--w:40%"></i></div>
+            <span class="playhead"></span><span class="rec mono">● REC</span>
+          </div>
+          <p class="mono tag">Montage vidéo</p>
+          <h3>Création et montage vidéo</h3>
+          <p>Création et montage de vidéos pour des projets académiques et personnels : rythme, découpage, habillage.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVE PLAYGROUND -->
+  <section id="atelier" class="section">
+    <div class="wrap">
+      <p class="mono label reveal">03 · Atelier</p>
+      <h2 class="reveal">Une fiche produit, <em>en direct.</em></h2>
+      <p class="intro reveal">Ce que j'aime dans l'e-commerce : chaque détail de la vitrine compte. Modifiez la fiche, le code et l'aperçu se mettent à jour en même temps.</p>
+      <div class="lab reveal">
+        <form class="lab-controls" id="lab" onsubmit="return false">
+          <label>Nom du produit<input id="lName" value="Sac en alfa tressé" maxlength="34"></label>
+          <label>Prix (DT)<input id="lPrice" type="number" value="68" min="1" max="9999"></label>
+          <label>Couleur principale
+            <span class="swatches" id="lColors">
+              <button type="button" data-c="#FF6B57" style="--c:#FF6B57" aria-label="Corail" class="on"></button>
+              <button type="button" data-c="#3A2560" style="--c:#3A2560" aria-label="Prune"></button>
+              <button type="button" data-c="#1F9C74" style="--c:#1F9C74" aria-label="Vert"></button>
+              <button type="button" data-c="#E0A526" style="--c:#E0A526" aria-label="Safran"></button>
+            </span>
+          </label>
+          <label>Arrondi des angles<input id="lRadius" type="range" min="0" max="28" value="16"></label>
+          <label class="check"><input id="lPromo" type="checkbox" checked> Afficher un badge promo −20 %</label>
+        </form>
+        <pre class="lab-code" aria-label="Code généré"><code id="lCode"></code></pre>
+        <div class="lab-preview">
+          <div class="product" id="lCard">
+            <span class="p-badge" id="pBadge">−20 %</span>
+            <div class="p-img" aria-hidden="true"><svg viewBox="0 0 120 100"><path d="M30 40h60l-6 46H36z" fill="currentColor" opacity=".9"/><path d="M44 40c0-14 32-14 32 0" fill="none" stroke="currentColor" stroke-width="5"/><path d="M36 54h48M38 66h44M40 78h40" stroke="#fff" stroke-opacity=".35" stroke-width="3"/></svg></div>
+            <h4 id="pName">Sac en alfa tressé</h4>
+            <p class="p-price"><b id="pPrice">54,40 DT</b> <s id="pOld">68,00 DT</s></p>
+            <button type="button" class="p-btn" id="pBtn">Ajouter au panier</button>
+          </div>
+          <p class="mono cart" id="cart">panier : 0 article</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PATH -->
+  <section id="parcours" class="section tint">
+    <div class="wrap">
+      <p class="mono label reveal">04 · Parcours</p>
+      <h2 class="reveal">Formation</h2>
+      <ol class="path">
+        <li class="reveal"><span class="mono y">2026 – 2027</span><div><h3>Licence E-Business, 2e année</h3><p>ESSEC Tunis</p></div></li>
+        <li class="reveal"><span class="mono y">2025 – 2026</span><div><h3>Licence en Sciences de l'Informatique et de Gestion, 1re année</h3><p>ESSEC Tunis</p></div></li>
+        <li class="reveal"><span class="mono y">2025</span><div><h3>Baccalauréat</h3><p>Mention Assez Bien</p></div></li>
+      </ol>
+      <p class="note reveal">Pas encore d'expérience professionnelle : très motivée pour progresser grâce à un stage et à des projets concrets.</p>
+    </div>
+  </section>
+
+  <!-- CERTIFS -->
+  <section id="certifs" class="section">
+    <div class="wrap">
+      <p class="mono label reveal">05 · Certifications</p>
+      <h2 class="reveal">Apprendre, <em>en continu.</em></h2>
+      <div class="certs">
+        <article class="cert wip reveal"><span class="mono">Base de données</span><h3>MTA Database Fundamentals</h3><p>Préparation en cours</p><i class="ring" aria-hidden="true"></i></article>
+        <article class="cert reveal"><span class="mono">Médias</span><h3>Éducation aux médias &amp; droit d'accès à l'information</h3></article>
+        <article class="cert reveal"><span class="mono">Journalisme</span><h3>Formats journalistiques</h3></article>
+        <article class="cert onair reveal"><span class="mono">Studio</span><h3>Animation studio</h3><b class="air mono">ON AIR</b></article>
+        <article class="cert onair reveal"><span class="mono">Radio</span><h3>Animation &amp; émission radio</h3><b class="air mono">ON AIR</b><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></article>
+        <article class="cert reveal"><span class="mono">Citoyenneté</span><h3>Code budgétaire municipal</h3></article>
+        <article class="cert reveal"><span class="mono">Citoyenneté</span><h3>Éducation civique &amp; citoyenneté</h3></article>
+      </div>
+      <div class="langs reveal">
+        <p class="mono label">Langues</p>
+        <div class="lang"><b>Français</b><span>courant</span><i style="--v:90%"></i></div>
+        <div class="lang"><b>Italien</b><span>bon niveau</span><i style="--v:70%"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section dark contact">
+    <div class="wrap">
+      <p class="mono label reveal">06 · Contact</p>
+      <h2 class="huge reveal">Un stage, un projet,<br><em>une idée ?</em></h2>
+      <div class="contact-row reveal">
+        <a class="btn btn-coral magnetic" href="mailto:chaymabenahmed003@gmail.com">chaymabenahmed003@gmail.com</a>
+        <button class="btn btn-line" type="button" id="copyMail">Copier l'e-mail</button>
+        <a class="btn btn-line" href="tel:+21628600711">+216 28 600 711</a>
+        <a class="btn btn-mint" href="assets/CV_Chayma_Ben_Ahmed.pdf" download>CV en PDF ↓</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot mono"><span>© 2026 Chayma Ben Ahmed</span><span>fait main en HTML, CSS &amp; JavaScript</span></footer>
+<div class="toast mono" id="toast" role="status"></div>
+<script src="main.js"></script>
+</body>
+</html>
